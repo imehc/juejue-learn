@@ -59,7 +59,7 @@
     "zod-i18n-map": "^3.0.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@openapitools/openapi-generator-cli": "2.44.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "26.6.11",
